@@ -283,4 +283,6 @@ Total number of books: **200**
 * :orange_book: ["Time Series for Macroeconomics and Finance"](https://static1.squarespace.com/static/5e6033a4ea02d801f37e15bb/t/5ed92dcb7665261af1aa23f2/1591291342389/time_series_book.pdf) by John H. Cochrane
 * :earth_africa: ["Demand Forecasting for Executives and Professionals"](https://dfep.netlify.app/) by Stephan Kolassa, Bahman Rostami-Tabar, and Enno Siemsen
 
+## Python fundamental
+* :orange_book: ["Learning python"](https://edu.anarcho-copy.org/Programming%20Languages/Python/Learning%20Python,%205th%20Edition.pdf) by Mark Lutz
 ---
